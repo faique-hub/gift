@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>A small gift for Utku</title>
+<title>Huzaif Chacha Ji ke naam ek chhota sa tohfa</title>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--bg1:#B8B6E8;--bg2:#8E91D4;--ink:#35378A;--soft:rgba(255,255,255,.55);--pink:#F3A6B6;--white:#fff;--panel:rgba(255,255,255,.82);
@@ -26,14 +26,14 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .hero{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:20px;max-width:1120px;margin:0 auto;padding:0 5vw 60px}
 .stage{position:relative;width:min(470px,92vw);aspect-ratio:1;margin:30px auto 0}
 .ring{position:absolute;inset:0;border-radius:50%;border:2px solid var(--soft);background:linear-gradient(180deg,rgba(255,255,255,.28),rgba(255,255,255,.04))}
-.stxt{position:absolute;top:17%;left:0;right:0;text-align:center;z-index:4}
+.stxt{position:absolute;top:8%;left:0;right:0;text-align:center;z-index:4;padding:0 8px}
 .thin{font-weight:300;font-size:clamp(1.8rem,6vw,2.8rem);letter-spacing:.14em;color:var(--white);margin:0}
-.bold{font-weight:800;font-size:clamp(1.9rem,6.4vw,3rem);letter-spacing:.1em;color:var(--white);margin:2px 0 0;line-height:1.1}
+.bold{font-weight:800;font-size:clamp(1.45rem,5.2vw,2.5rem);letter-spacing:.08em;color:var(--white);margin:2px 0 0;line-height:1.05}
 .sub{font-weight:700;font-size:.72rem;letter-spacing:.16em;color:var(--pink);margin:14px 0 0}
 .ped{position:absolute;left:50%;bottom:6%;width:min(250px,56%);margin-left:calc(min(250px,56%)/-2);height:100px}
 .ptop{height:56px;border-radius:50%;background:linear-gradient(#fff,#E4E3F8);box-shadow:0 6px 0 #CFCEF0;position:absolute;top:0;left:0;right:0;z-index:2}
 .pbody{position:absolute;top:28px;left:0;right:0;height:72px;background:linear-gradient(90deg,#BDBEE9,#F4F3FF 40%,#B6B7E6);border-radius:0 0 50% 50%/0 0 28px 28px;box-shadow:0 22px 30px rgba(40,42,110,.28)}
-.gift{position:absolute;left:50%;bottom:calc(100% - 38px);width:100px;height:84px;margin-left:-50px;background:none;border:0;padding:0;cursor:pointer;z-index:3}
+.gift{position:absolute;left:50%;bottom:0;width:100px;height:84px;margin-left:-50px;background:none;border:0;padding:0;cursor:pointer;z-index:3}
 .gbody{position:absolute;bottom:0;left:7px;right:7px;height:54px;background:linear-gradient(#fff,#D9D7F5);border-radius:6px;box-shadow:0 8px 14px rgba(40,42,110,.18)}
 .gbody::after,.glid::after{content:"";position:absolute;left:50%;width:14px;margin-left:-7px;top:0;bottom:0;background:#6E74D6}
 .glid{position:absolute;top:4px;left:0;right:0;height:30px;background:var(--pink);border-radius:7px;transition:transform .6s cubic-bezier(.3,1.5,.5,1);transform-origin:left bottom}
@@ -92,57 +92,57 @@ canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index
 <body>
 <div class="wrap" id="wrap">
   <i class="orb o1"></i><i class="orb o2"></i><i class="orb o3"></i>
-  <nav><span class="logo">FOR UTKU</span><div class="tabs"><button class="tab" data-p="note">NOTE</button><button class="tab" data-p="wish">WISH</button></div></nav>
+  <nav><span class="logo">HUZAIF CHACHA JI KE LIYE</span><div class="tabs"><button class="tab" data-p="note">CHACHA JI KI BAATEIN</button><button class="tab" data-p="wish">DUA AUR WISH</button></div></nav>
   <main class="hero">
-    <section class="stage" aria-label="Gift on a pedestal">
+    <section class="stage" aria-label="Tohfa sajaya gaya hai">
       <div class="ring"></div>
       <div class="stxt">
-        <p class="thin">HELLO</p>
-        <h1 class="bold">UTKU,<br>THIS IS<br>FOR YOU</h1>
+        <p class="thin">NAMASTE</p>
+        <h1 class="bold">HUZAIF CHACHA JI,<br>YEH TOHFA<br>AAPKE LIYE</h1>
         <p class="sub"></p>
       </div>
       <div class="ped">
-        <button class="gift" id="gift" aria-label="Open the gift"><span class="gbody"></span><span class="glid"></span></button>
+        <button class="gift" id="gift" aria-label="Tohfa kholiye"><span class="gbody"></span><span class="glid"></span></button>
         <div class="ptop"></div><div class="pbody"></div>
       </div>
     </section>
     <section class="side">
       <div class="balloons" id="balloons"></div>
-      <p class="date">JUST · BECAUSE</p>
-      <span class="tag">POP A BALLOON</span>
-      <p class="copy">A small note for a new friend. Pop the balloons to read a few messages, then open the gift.</p>
+      <p class="date">BAS · AISE HI</p>
+      <span class="tag">GUBBARA PHODO</span>
+      <p class="copy">Chachu ji ke liye kuch hasi-mazaak bhari baatein! Gubbare phodo, paighaam padho aur phir tohfa kholo.</p>
       <div class="row">
         
-        <span class="count" id="count">0 OF 5 POPPED</span>
+        <span class="count" id="count">0 / 5 GUBBARE PHOOTE</span>
       </div>
     </section>
-  <div class="scroll">SCROLL</div></main>
-  <section class="outro"><h2 class="rv">Hello, Utku.</h2><p class="rv">Thanks for being such a great friend.</p><p class="rv">I hope this made your day a little better.</p><button class="pill rv" id="top">BACK TO TOP</button></section>
+  <div class="scroll">NEECHE DEKHO</div></main>
+  <section class="outro"><h2 class="rv">Huzaif Chacha Ji, salaam!</h2><p class="rv">Aap ghar ke woh VIP hain jinki entry par chai bhi khud garam ho jaati hai!</p><p class="rv">Bas chacha ji, haste rahiye... warna ghar ki raunak kaun sambhalega?</p><button class="pill rv" id="top">WAAPAS UPAR</button></section>
 </div>
 <div id="bar"></div>
 <div id="toast" role="status" aria-live="polite"></div>
 <div id="note" class="ov" role="dialog" aria-modal="true" aria-labelledby="nt">
   <div class="card">
-    <h2 id="nt">Hi Utku,</h2>
-    <p>I wanted to do something small and thoughtful for a new friend.</p>
-    <p>Thank you for being so easy to talk to. Good people are rare, and I am glad we got to know each other.</p>
-    <p>I hope this made you smile.</p>
-    <p class="sig">YOUR FRIEND</p>
-    <button class="cta x" id="close">CLOSE</button>
+    <h2 id="nt">Assalaamualaikum Huzaif Chacha Ji!</h2>
+    <p>Chachu ji, aapke liye ek chhota sa tohfa banaya hai. Dil se hai, bas budget thoda bachchon wala hai!</p>
+    <p>Aapki baaton ka jawab nahi! Kabhi mashwara free mein dete hain aur kabhi aisa lecture ki Google bhi notes banane lage. Lekin aapke bina ghar ki mehfil adhoori hai!</p>
+    <p>Haste rahiye chacha ji, aapki smile se lagta hai jaise bijli ka bill maaf ho gaya ho!</p>
+    <p class="sig">AAPKA PYARA BHATEEJA</p>
+    <button class="cta x" id="close">BAND KARO</button>
   </div>
 </div>
 
 
-<div id="pw" class="ov" role="dialog" aria-modal="true" aria-label="Make a wish"><div class="card"><h2>Make a wish</h2><button class="starw" id="star" aria-label="Make a wish">★</button><p id="wt">Tap the star.</p><button class="cta" id="wb">NEW WISH</button><button class="cta x">CLOSE</button></div></div>
+<div id="pw" class="ov" role="dialog" aria-modal="true" aria-label="Wish maangiye"><div class="card"><h2>Chacha Ji, ek wish maangiye!</h2><button class="starw" id="star" aria-label="Wish maangiye">★</button><p id="wt">Taare ko dabaiye aur wish maangiye!</p><button class="cta" id="wb">NAYI WISH</button><button class="cta x">BAND KARO</button></div></div>
 <canvas id="cf"></canvas>
 <script>
 var $=function(i){return document.getElementById(i)};
 var msgs=[
- "Good people are rare. I am glad we got to know each other, Utku.",
- "Your good energy makes any conversation better.",
- "Distance is no problem for a good friendship. Here is to more good chats.",
- "May your week be full of small wins.",
- "Thanks for being such a great friend. Here is to many more good conversations."
+ "Huzaif Chacha Ji jahan baith jaayein, wahan mehfil apne aap shuru ho jaati hai!",
+ "Chacha Ji ke jokes kabhi purane nahi hote... bas kabhi-kabhi samajhne mein do din lag jaate hain!",
+ "Chacha Ji ka phone aaye toh samajh jao: ya toh koi kaam hai, ya phir lambi wali guftagu taiyaar hai!",
+ "Allah kare aapke din khushiyon se bhare hon, aur chai hamesha garam mile!",
+ "Aap ghar ke woh VIP hain jinki entry par chai bhi khud garam ho jaati hai! Aapki baaton ka silsila yun hi chalta rahe!"
 ];
 var cols=[["#fff","#9FA8F0"],["#fff","#F3A6B6"],["#fff","#6E74D6"],["#fff","#B9A7EA"],["#fff","#8FC5E8"]];
 var spots=[[2,50],[62,10],[36,2],[0,0],[64,150]];
@@ -152,14 +152,14 @@ msgs.forEach(function(m,i){
   var b=document.createElement("button");b.className="bl";
   b.style.left=spots[i][0]+"px";b.style.top=spots[i][1]+"px";
   b.style.setProperty("--c1",cols[i][0]);b.style.setProperty("--c2",cols[i][1]);
-  b.style.animationDelay=(i*.7)+"s";b.setAttribute("aria-label","Balloon "+(i+1));
+  b.style.animationDelay=(i*.7)+"s";b.setAttribute("aria-label","Gubbara "+(i+1));
   b.innerHTML="<i></i>";
   b.onclick=function(){
     if(b.classList.contains("gone"))return;
     var r=b.getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height/2,26);
     b.classList.add("gone");popped++;
-    $("count").textContent=popped+" OF 5 POPPED";
-    say(popped===5?"That is all five. Now open the gift.":m);
+    $("count").textContent=popped+" / 5 GUBBARE PHOOTE";
+    say(popped===5?"Paanchon gubbare phoot gaye! Ab Chacha Ji, tohfa kholiye!":m);
     
   };
   B.appendChild(b);
@@ -176,7 +176,7 @@ function closeAll(){document.querySelectorAll(".ov").forEach(function(o){o.class
 document.querySelectorAll(".tab").forEach(function(t){t.onclick=function(){closeAll();var p=t.dataset.p;if(p==="note"){openGift();return}$(OV[p]).classList.add("show");burst(innerWidth/2,innerHeight*.4,30)}});
 
 
-var Wd=["A week full of small wins.","A surprise message that makes your day.","More free time for the things you enjoy.","A great song that stays stuck in your head, for the right reasons.","Good news you were not expecting."],wi=-1;
+var Wd=["Har din khushi aur har shaam garma-garam chai!","Aisa surprise jo bijli ke bill se zyada khushi de!","Aaram ka waqt mile, aur ghar wale kaam ki list bhool jaayein!","Aisa gaana jo din bhar yaad rahe, lekin chacha ji ki tarah repeat par na chale!","Aisi khushkhabri mile ki aap khushi mein sabko chai pila dein!"],wi=-1;
 function wish(){var n;do{n=Math.floor(Math.random()*Wd.length)}while(n===wi);wi=n;$("wt").textContent=Wd[n];burst(innerWidth/2,innerHeight*.38,24)}
 $("wb").onclick=$("star").onclick=wish;
 document.querySelectorAll(".x").forEach(function(x){x.onclick=closeAll});
